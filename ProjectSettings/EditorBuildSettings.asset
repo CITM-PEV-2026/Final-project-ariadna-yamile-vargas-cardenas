@@ -8,6 +8,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/SeleccionPersonaje.unity
+    guid: 7557827447b43480096b2051af3ef50a
+  - enabled: 1
+    path: Assets/Scenes/Historia.unity
+    guid: 1334fac3f944e451d852d72945b091ea
+  - enabled: 1
+    path: Assets/Scenes/MenuInicio.unity
+    guid: 5fa071687c1944342be2dade50bf6ebc
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
