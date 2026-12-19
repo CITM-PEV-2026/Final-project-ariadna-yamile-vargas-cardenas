@@ -148,13 +148,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8aca2e987b174fc418430b2ed0ad1722, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::minigame3
+  InputActions: {fileID: 0}
   colours:
+  - {fileID: 2100000, guid: 35da116052cafde4abd5c46acb27c4c3, type: 2}
+  - {fileID: 2100000, guid: 5fa34acb243933c4db1a9a1e3adaa4d5, type: 2}
   - {fileID: 2100000, guid: 8e9bf3ebcaae88941b5e986cacf4b605, type: 2}
   - {fileID: 2100000, guid: b6bf0701e941e3248b5618158a37d28e, type: 2}
   - {fileID: 2100000, guid: d706929a7f6b92649bca14cefac006d3, type: 2}
   - {fileID: 2100000, guid: 600731607419dc146a1e8b8775c34120, type: 2}
   - {fileID: 2100000, guid: 3b409091ea1ef054e93af604f646f13a, type: 2}
   - {fileID: 2100000, guid: c9a112e16ae17504b93d33d431c1a4ab, type: 2}
+  - {fileID: 2100000, guid: 3076bcd0e76f7864eb800cc65311e2d4, type: 2}
   - {fileID: 2100000, guid: 24ea9d78393ccb7439fde5b19d6b91fc, type: 2}
   - {fileID: 2100000, guid: 6bb204fd3dfd9f74faeec60b9314ce63, type: 2}
   - {fileID: 2100000, guid: 8e4f20b5ab2e4cc43afb48d053c68cc2, type: 2}
@@ -176,7 +180,6 @@ MonoBehaviour:
   - {fileID: 2100000, guid: e13b8dac67895d24d99aa219c496d3b0, type: 2}
   - {fileID: 2100000, guid: f1248c6b7d6e41941ac27643dd3590db, type: 2}
   - {fileID: 2100000, guid: e3bc0abcddd4b6a498073f3652a18615, type: 2}
-  - {fileID: 2100000, guid: fdceb796e4f1a0943a7890a9335f0f4b, type: 2}
   balls:
   - {fileID: 1293058407}
   - {fileID: 1024894217}
