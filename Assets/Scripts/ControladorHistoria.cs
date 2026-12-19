@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class ControladorHistoria : MonoBehaviour
 {
@@ -59,6 +60,7 @@ public class ControladorHistoria : MonoBehaviour
     {
         if (diapositiva >= 4)
         {
+            SceneManager.LoadScene("main");
             return;
         }
 
@@ -77,7 +79,7 @@ public class ControladorHistoria : MonoBehaviour
         if (diapositiva == 4)
         {
             imagenHistoria.sprite = cerradas[4];
-            botonSiguiente.SetActive(false);
+            botonSiguiente.SetActive(true);
         }
         else
         {
@@ -107,4 +109,5 @@ public class ControladorHistoria : MonoBehaviour
         }
     }
 }
- 
+
+
