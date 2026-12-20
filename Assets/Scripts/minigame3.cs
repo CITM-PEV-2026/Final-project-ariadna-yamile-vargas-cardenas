@@ -20,8 +20,10 @@ public class minigame3 : MonoBehaviour
     public Button backLost;
     public Button backWon;
 
-    public Image gameWon;
-    public Image gameOver;
+    public GameObject gameWon;
+    public GameObject gameOver;
+    public GameObject blackScreen;
+    public GameObject whiteScreen;
 
     private int OddOneOut;
     private int colour = 0;
@@ -41,6 +43,8 @@ public class minigame3 : MonoBehaviour
         gameOver.gameObject.SetActive(false);
         backLost.gameObject.SetActive(false);
         backWon.gameObject.SetActive(false);
+        blackScreen.gameObject.SetActive(false);
+        whiteScreen.gameObject.SetActive(false);
 
         clicking = InputSystem.actions.FindAction("Clicking");
         clicking.Enable();
@@ -148,6 +152,7 @@ public class minigame3 : MonoBehaviour
 
             if (gameWon != null)
                 gameWon.gameObject.SetActive(true);
+                whiteScreen.gameObject.SetActive(true);
             if (backWon != null)
                 backWon.gameObject.SetActive(true);
 
@@ -163,6 +168,7 @@ public class minigame3 : MonoBehaviour
 
             if (gameOver != null)
                 gameOver.gameObject.SetActive(true);
+                blackScreen.gameObject.SetActive(true);
             if (backLost != null)
                 backLost.gameObject.SetActive(true);
 
