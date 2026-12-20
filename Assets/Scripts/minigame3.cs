@@ -9,10 +9,14 @@ public class minigame3 : MonoBehaviour
     public Material[] colours;
     public GameObject[] balls = new GameObject[9];
 
+    public TMPro.TextMeshProUGUI level;
+    public TMPro.TextMeshProUGUI TotalPoints;
+    public TMPro.TextMeshProUGUI timeLeft;
+
     private int OddOneOut;
     private int colour = 0;
     private int OddColour = 1;
-    private int Points;
+    private int Points = 0;
     private int currentRound;
 
     private float timer;
@@ -26,7 +30,7 @@ public class minigame3 : MonoBehaviour
         clicking = InputSystem.actions.FindAction("Clicking");
         clicking.Enable();
         clicking.performed += ctx => CheckClick();
-        timer = 30f;
+        timer = 35f;
         currentRound = 1;
         Round();
     }
@@ -69,6 +73,10 @@ public class minigame3 : MonoBehaviour
                 playing = false;
             }
         }
+
+        level.text = "Level: " + currentRound;
+        timeLeft.text = "Time: " + timer.ToString("F0");
+        TotalPoints.text = "Points: " + Points;
     }
 
     private void CheckClick()
@@ -97,6 +105,7 @@ public class minigame3 : MonoBehaviour
                 }
                 else
                 {
+                    Points--;
                     //World level down 1 point!!!
                 }
             }
