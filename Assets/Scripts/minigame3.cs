@@ -2,6 +2,7 @@ using Unity.VisualScripting;
 using UnityEditor.SpeedTree.Importer;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 public class minigame3 : MonoBehaviour
 {
@@ -12,6 +13,9 @@ public class minigame3 : MonoBehaviour
     public TMPro.TextMeshProUGUI level;
     public TMPro.TextMeshProUGUI TotalPoints;
     public TMPro.TextMeshProUGUI timeLeft;
+
+    public Image gameWon;
+    public Image gameOver;
 
     private int OddOneOut;
     private int colour = 0;
@@ -69,7 +73,7 @@ public class minigame3 : MonoBehaviour
 
             if (timer <= 0)
             {
-                //add a text to canvas saying game over too
+                EndOfGame(false);
                 playing = false;
             }
         }
@@ -78,6 +82,7 @@ public class minigame3 : MonoBehaviour
         timeLeft.text = "Time: " + timer.ToString("F0");
         TotalPoints.text = "Points: " + Points;
     }
+
 
     private void CheckClick()
     {
@@ -102,15 +107,46 @@ public class minigame3 : MonoBehaviour
                         currentRound++;
                         Invoke(nameof(Round), 0f);
                     }
+
+                    else
+                    {
+                        EndOfGame(true);
+                    }
                 }
                 else
                 {
                     Points--;
-                    //World level down 1 point!!!
+
+                    EndOfGame(false);
                 }
             }
 
         }
+    }
+
+    private void EndOfGame(bool WonLost)
+    {
+        if(WonLost == true)
+        {
+            Destroy(level);
+            Destroy(timeLeft);
+            Destroy(TotalPoints);
+            
+            //image Game Won on canvas
+            //habilitate button to another unity scene
+            //world lvl up
+        }
+
+        else
+        {
+            Destroy(level);
+            Destroy(timeLeft);
+            Destroy(TotalPoints);
+            //image Game Over on canvas
+            //habilitat button to another unity scene
+            //world lvl down
+        }
+
     }
 
 }
