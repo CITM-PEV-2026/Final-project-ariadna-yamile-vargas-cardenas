@@ -2,6 +2,7 @@ using Unity.VisualScripting;
 using UnityEditor.SpeedTree.Importer;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class minigame3 : MonoBehaviour
@@ -13,6 +14,9 @@ public class minigame3 : MonoBehaviour
     public TMPro.TextMeshProUGUI level;
     public TMPro.TextMeshProUGUI TotalPoints;
     public TMPro.TextMeshProUGUI timeLeft;
+
+    public Button backLost;
+    public Button backWon;
 
     public Image gameWon;
     public Image gameOver;
@@ -31,6 +35,11 @@ public class minigame3 : MonoBehaviour
 
     private void Awake()
     {
+        gameWon.gameObject.SetActive(false);
+        gameOver.gameObject.SetActive(false);
+        backLost.gameObject.SetActive(false);
+        backWon.gameObject.SetActive(false);
+
         clicking = InputSystem.actions.FindAction("Clicking");
         clicking.Enable();
         clicking.performed += ctx => CheckClick();
@@ -128,25 +137,31 @@ public class minigame3 : MonoBehaviour
     {
         if(WonLost == true)
         {
-            Destroy(level);
-            Destroy(timeLeft);
+            level.gameObject.SetActive(false);
+            timeLeft.gameObject.SetActive(false);
+            TotalPoints.gameObject.SetActive(false);
             Destroy(TotalPoints);
-            
-            //image Game Won on canvas
-            //habilitate button to another unity scene
-            //world lvl up
+
+            gameWon.gameObject.SetActive(true);
+            backWon.gameObject.SetActive(true);
+
         }
 
         else
         {
-            Destroy(level);
-            Destroy(timeLeft);
-            Destroy(TotalPoints);
-            //image Game Over on canvas
-            //habilitat button to another unity scene
-            //world lvl down
+            level.gameObject.SetActive(false);
+            timeLeft.gameObject.SetActive(false);
+            TotalPoints.gameObject.SetActive(false);
+
+            gameOver.gameObject.SetActive(true);
+            backLost.gameObject.SetActive(true);
+
         }
 
+    }
+    public void LoadScene()
+    {
+        SceneManager.LoadScene("main");
     }
 
 }
