@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEditor.SpeedTree.Importer;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -8,33 +9,97 @@ public class minigame3 : MonoBehaviour
     public Material[] colours;
     public GameObject[] balls = new GameObject[9];
 
+    private int OddOneOut;
+    private int colour = 0;
+    private int OddColour = 1;
+    private int Points;
+    private int currentRound;
+
+    private float timer;
+
+    bool playing;
+
     private InputAction clicking;
 
     private void Awake()
     {
-        clicking = InputSystem.actions.FindAction("RightClick");
+        clicking = InputSystem.actions.FindAction("Clicking");
+        clicking.Enable();
+        clicking.performed += ctx => CheckClick();
+        timer = 30f;
+        currentRound = 1;
+        Round();
     }
-
-    private void FixedUpdate()
-    {
-        for (int i = 0; i < colours.Length; i++) {
 
             //idea: fer com comprovar que s'ha clicat la q és de color diferent
             //mirant si el color coincideix amb el del array
             //sempre els pars (i el 0) son els colors bons (0, 2, 4, 6)
             //i els impars son els dolents (1, 3, 5, 7)
 
-            i++;
+    private void Round()
+    {
+        for (int i = 0; i < balls.Length; i++)
+        {
+            balls[i].GetComponent<Renderer>().material.color = colours[colour].color;
 
-            GameObject OddOneOut;
+        }
 
-            for (int a = 0; a < balls.Length; a++){
+        //we choose a random ball to have the bad colour
+        OddOneOut = Random.Range(0, 8);
 
-                if(balls[a].GetComponent<Renderer>().material.color = colours[i])
-                    OddOneOut = balls[a];
+        balls[OddOneOut].GetComponent<Renderer>().material.color = colours[OddColour].color;
+        OddColour = OddColour + 2;
 
+        colour = colour + 2; ; //we skip two numbers so we don't choose an
+                               //odd colour as the main one
+
+        playing = true;
+
+    }
+
+    private void Update()
+    {
+        if (playing)
+        {
+            timer -= Time.deltaTime;
+
+            if (timer <= 0)
+            {
+                //add a text to canvas saying game over too
+                playing = false;
             }
+        }
+    }
 
+    private void CheckClick()
+    {
+
+        if (clicking.WasPressedThisFrame())
+        {
+
+            Ray ray = Camera.main.ScreenPointToRay(Mouse.current.position.ReadValue());
+            RaycastHit hit;
+
+            if (Physics.Raycast(ray, out hit))
+            {
+                GameObject clickedBall = hit.collider.gameObject;
+
+                if(clickedBall == balls[OddOneOut])
+                {
+                    Points++;
+                    playing = false;
+
+                    if (currentRound < 15)
+                    {
+                        currentRound++;
+                        Invoke(nameof(Round), 0f);
+                    }
+                }
+                else
+                {
+                    //World level down 1 point!!!
+                }
+            }
 
         }
     }
