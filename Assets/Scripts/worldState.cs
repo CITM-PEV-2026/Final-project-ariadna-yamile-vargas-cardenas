@@ -2,8 +2,19 @@ using UnityEngine;
 
 public class worldState : MonoBehaviour
 {
-    private int world = 0;
-    private string[] countdown;
+    private int world = 10;
+
+    public void IncreaseWorld()
+    {
+        if (world < 20)
+            world++;
+    }
+
+    public void DecreaseWorld()
+    {
+        if (world > 0)
+            world--;
+    }
 
     void Start()
     {

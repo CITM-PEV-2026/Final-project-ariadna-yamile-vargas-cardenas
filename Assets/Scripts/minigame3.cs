@@ -7,6 +7,8 @@ using UnityEngine.UI;
 
 public class minigame3 : MonoBehaviour
 {
+    public worldState worldStateManager;
+
     public InputActionAsset InputActions;
     public Material[] colours;
     public GameObject[] balls = new GameObject[9];
@@ -125,7 +127,11 @@ public class minigame3 : MonoBehaviour
                 else
                 {
                     Points--;
-
+                    //We are also going to consider that running out of time
+                    //is a best case scenario than getting a wrong answer
+                    //so no matter how high points are, we are still going
+                    //to decrease one number
+                    worldStateManager.DecreaseWorld();
                     EndOfGame(false);
                 }
             }
@@ -137,6 +143,7 @@ public class minigame3 : MonoBehaviour
     {
         if(WonLost == true)
         {
+            WorldStats();
             level.gameObject.SetActive(false);
             timeLeft.gameObject.SetActive(false);
             TotalPoints.gameObject.SetActive(false);
@@ -149,6 +156,7 @@ public class minigame3 : MonoBehaviour
 
         else
         {
+            WorldStats();
             level.gameObject.SetActive(false);
             timeLeft.gameObject.SetActive(false);
             TotalPoints.gameObject.SetActive(false);
@@ -162,6 +170,35 @@ public class minigame3 : MonoBehaviour
     public void LoadScene()
     {
         SceneManager.LoadScene("main");
+    }
+
+    public void WorldStats()
+    {
+
+        if(Points <= 0)
+        {
+            worldStateManager.DecreaseWorld();
+            worldStateManager.DecreaseWorld();
+        }
+
+        else if (Points > 0 && Points <= 6)
+        {
+            //we are running a strict program LMAO, otherwise
+            //it would be too easy to win
+            worldStateManager.DecreaseWorld();
+        }
+
+        else if (Points > 6 && Points <= 12)
+        {
+            worldStateManager.IncreaseWorld();
+        }
+
+        else
+        {
+            worldStateManager.IncreaseWorld();
+            worldStateManager.IncreaseWorld();
+        }
+
     }
 
 }
