@@ -11,10 +11,11 @@ public class triggerL : MonoBehaviour
 
     // texts
     public GameObject blackScreen;
+    public GameObject whiteScreen;
     public TextMeshProUGUI textScore;
     public TextMeshProUGUI textPoint;
-    public TextMeshProUGUI textLost;
-    public TextMeshProUGUI textWon;
+    public GameObject textLost;
+    public GameObject textWon;
 
     void Start()
     {
@@ -24,13 +25,14 @@ public class triggerL : MonoBehaviour
         textLost.gameObject.SetActive(false);
         textWon.gameObject.SetActive(false);
         blackScreen.gameObject.SetActive(false);
+        whiteScreen.gameObject.SetActive(false);
     }
 
     void OnTriggerEnter(Collider cube)
     {
         string cubeName = cube.gameObject.name;
 
-        if (sideName == "good")
+        if (sideName == "toss")
         {
             if (cubeName.StartsWith("l"))
             {
@@ -88,17 +90,18 @@ public class triggerL : MonoBehaviour
 
     void Update()
     {
-        if (sideName == "good" && cubeCount > maxCubes)
+        if (sideName == "toss" && cubeCount > maxCubes)
         {
-            blackScreen.gameObject.SetActive(true);
             if (score <= 8) // The player must have most correct to win
             {
                 textLost.gameObject.SetActive(true);
+                blackScreen.gameObject.SetActive(true);
                 textScore.color = Color.red;
             }
             else if (score > 8)
             {
                 textWon.gameObject.SetActive(true);
+                whiteScreen.gameObject.SetActive(true);
                 textScore.color = Color.green;
             }
         }
