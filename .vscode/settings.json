@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Sin título.slnx"
+    "dotnet.defaultSolution": "Final-project-ariadna-yamile-vargas-cardenas.slnx"
 }
