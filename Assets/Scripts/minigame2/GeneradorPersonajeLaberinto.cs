@@ -12,8 +12,8 @@ public class GeneradorPersonajeLaberinto : MonoBehaviour
 
     void Start()
     {
-        int elegido = PlayerPrefs.GetInt("PersonajeElegido", 1);
-
+        int elegido = PlayerPrefs.GetInt("PersonajeElegido", 3);
+        
         GameObject personajeSeleccionado = null;
 
         switch (elegido)

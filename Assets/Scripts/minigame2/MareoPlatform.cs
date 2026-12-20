@@ -11,12 +11,10 @@ public class MareoPlatform : MonoBehaviour
     public float duracionGiro = 0.25f;
 
     private Renderer rueda;
-    private Collider zonaMareo;
 
     void Start()
     {
         rueda = GetComponent<Renderer>();
-        zonaMareo = GetComponent<Collider>();
     }
 
     void OnTriggerEnter(Collider other)
@@ -26,11 +24,9 @@ public class MareoPlatform : MonoBehaviour
 
         utilizada = true;
 
+        // Cambiar el color a gris
         if (rueda != null)
             rueda.material.color = Color.gray;
-
-        if (zonaMareo != null)
-            zonaMareo.enabled = false;
 
         MovimientoLaberinto movimiento =
             other.GetComponent<MovimientoLaberinto>();
@@ -61,7 +57,6 @@ public class MareoPlatform : MonoBehaviour
         }
 
         personaje.rotation = rotacionFinal;
-
         movimiento.enabled = true;
 
         float velocidadOriginal = movimiento.velocidad;

@@ -13,16 +13,16 @@ public class MovimientoLaberinto : MonoBehaviour
         if (Keyboard.current != null)
         {
             if (Keyboard.current.wKey.isPressed)
-                movimiento.y = 1;
-
-            if (Keyboard.current.sKey.isPressed)
-                movimiento.y = -1;
-
-            if (Keyboard.current.aKey.isPressed)
                 movimiento.x = -1;
 
-            if (Keyboard.current.dKey.isPressed)
+            if (Keyboard.current.sKey.isPressed)
                 movimiento.x = 1;
+
+            if (Keyboard.current.aKey.isPressed)
+                movimiento.y = 1;
+
+            if (Keyboard.current.dKey.isPressed)
+                movimiento.y = -1;
         }
 
         Vector3 direccion = -transform.forward * movimiento.y -
