@@ -25,8 +25,9 @@ public class MareoPlatform : MonoBehaviour
         utilizada = true;
 
         // Cambiar el color a gris
-        if (rueda != null)
-            rueda.material.color = Color.gray;
+        //if (rueda != null)
+            //rueda.material.color = Color.grey;
+            Debug.LogError("Se ha deshabilitado el mareo");
 
         MovimientoLaberinto movimiento =
             other.GetComponent<MovimientoLaberinto>();
