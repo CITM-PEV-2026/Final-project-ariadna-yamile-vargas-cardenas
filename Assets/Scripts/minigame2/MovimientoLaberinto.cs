@@ -25,8 +25,8 @@ public class MovimientoLaberinto : MonoBehaviour
                 movimiento.x = 1;
         }
 
-        Vector3 direccion = transform.forward * movimiento.y +
-                            transform.right * movimiento.x;
+        Vector3 direccion = -transform.forward * movimiento.y -
+                    transform.right * movimiento.x;
 
         transform.position += direccion * velocidad * Time.deltaTime;
     }
