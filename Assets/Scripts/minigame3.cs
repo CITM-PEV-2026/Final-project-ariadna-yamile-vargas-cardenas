@@ -108,7 +108,7 @@ public class minigame3 : MonoBehaviour
             {
                 GameObject clickedBall = hit.collider.gameObject;
 
-                if(clickedBall == balls[OddOneOut])
+                if (clickedBall == balls[OddOneOut])
                 {
                     Points++;
                     playing = false;
@@ -126,12 +126,8 @@ public class minigame3 : MonoBehaviour
                 }
                 else
                 {
+                    playing = false;
                     Points--;
-                    //We are also going to consider that running out of time
-                    //is a best case scenario than getting a wrong answer
-                    //so no matter how high points are, we are still going
-                    //to decrease one number
-                    worldStateManager.DecreaseWorld();
                     EndOfGame(false);
                 }
             }
@@ -141,28 +137,34 @@ public class minigame3 : MonoBehaviour
 
     private void EndOfGame(bool WonLost)
     {
-        if(WonLost == true)
+        if (WonLost == true)
         {
-            WorldStats();
+            if (worldStateManager != null)
+                WorldStats();
             level.gameObject.SetActive(false);
             timeLeft.gameObject.SetActive(false);
             TotalPoints.gameObject.SetActive(false);
             Destroy(TotalPoints);
 
-            gameWon.gameObject.SetActive(true);
-            backWon.gameObject.SetActive(true);
+            if (gameWon != null)
+                gameWon.gameObject.SetActive(true);
+            if (backWon != null)
+                backWon.gameObject.SetActive(true);
 
         }
 
         else
         {
-            WorldStats();
+            if (worldStateManager != null)
+                WorldStats();
             level.gameObject.SetActive(false);
             timeLeft.gameObject.SetActive(false);
             TotalPoints.gameObject.SetActive(false);
 
-            gameOver.gameObject.SetActive(true);
-            backLost.gameObject.SetActive(true);
+            if (gameOver != null)
+                gameOver.gameObject.SetActive(true);
+            if (backLost != null)
+                backLost.gameObject.SetActive(true);
 
         }
 
@@ -175,7 +177,7 @@ public class minigame3 : MonoBehaviour
     public void WorldStats()
     {
 
-        if(Points <= 0)
+        if (Points <= 0)
         {
             worldStateManager.DecreaseWorld();
             worldStateManager.DecreaseWorld();
