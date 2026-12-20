@@ -1697,7 +1697,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: -0.28996, z: 0}
-  m_LocalScale: {x: 9.365078, y: 5.709717, z: 5.709717}
+  m_LocalScale: {x: 39.89336, y: 24.322252, z: 24.322252}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -2579,7 +2579,7 @@ Transform:
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7071068, z: -0.7071068, w: 0}
-  m_LocalPosition: {x: 0, y: 35, z: 1}
+  m_LocalPosition: {x: 0, y: 45, z: 1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2629,6 +2629,79 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1 &351169622
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 351169625}
+  - component: {fileID: 351169624}
+  - component: {fileID: 351169623}
+  m_Layer: 0
+  m_Name: funcion8
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &351169623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 351169622}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af19d5607f5776547ad5a98b12d194fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MareoPlatform
+  velocidadReducida: 2
+  duracionLentitud: 1.5
+  duracionGiro: 0.25
+  esferas:
+  - {fileID: 1400057470}
+--- !u!136 &351169624
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 351169622}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 1
+  m_Direction: 1
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &351169625
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 351169622}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.4, y: -0.28996, z: -10.04}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &369150297
 GameObject:
   m_ObjectHideFlags: 0
@@ -2642,8 +2715,9 @@ GameObject:
   - component: {fileID: 369150299}
   - component: {fileID: 369150298}
   - component: {fileID: 369150302}
+  - component: {fileID: 369150303}
   m_Layer: 0
-  m_Name: mareo
+  m_Name: mareo3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2759,6 +2833,19 @@ MonoBehaviour:
   velocidadReducida: 2
   duracionLentitud: 1.5
   duracionGiro: 0.25
+  esferas: []
+--- !u!114 &369150303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 369150297}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b89c870793c4e4289d7a016196192e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EsferasMareo
 --- !u!1 &376961677
 GameObject:
   m_ObjectHideFlags: 0
@@ -4472,6 +4559,79 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 540455409}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &574619389
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 574619392}
+  - component: {fileID: 574619391}
+  - component: {fileID: 574619390}
+  m_Layer: 0
+  m_Name: funcion7
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &574619390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 574619389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af19d5607f5776547ad5a98b12d194fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MareoPlatform
+  velocidadReducida: 2
+  duracionLentitud: 1.5
+  duracionGiro: 0.25
+  esferas:
+  - {fileID: 1863953435}
+--- !u!136 &574619391
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 574619389}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 1
+  m_Direction: 1
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &574619392
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 574619389}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.963, y: -0.28996, z: -1.956}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &576195933
 GameObject:
   m_ObjectHideFlags: 0
@@ -4938,7 +5098,7 @@ GameObject:
   - component: {fileID: 605039049}
   - component: {fileID: 605039048}
   m_Layer: 0
-  m_Name: funcion (2)
+  m_Name: funcion3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4959,6 +5119,8 @@ MonoBehaviour:
   velocidadReducida: 2
   duracionLentitud: 1.5
   duracionGiro: 0.25
+  esferas:
+  - {fileID: 369150303}
 --- !u!136 &605039049
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -4991,7 +5153,7 @@ Transform:
   m_GameObject: {fileID: 605039047}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 14.3, y: -0.28996, z: 1.9}
+  m_LocalPosition: {x: 5.95, y: -0.28996, z: 10.58}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5350,8 +5512,9 @@ GameObject:
   - component: {fileID: 672374860}
   - component: {fileID: 672374859}
   - component: {fileID: 672374863}
+  - component: {fileID: 672374864}
   m_Layer: 0
-  m_Name: mareo
+  m_Name: mareo5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5467,6 +5630,19 @@ MonoBehaviour:
   velocidadReducida: 2
   duracionLentitud: 1.5
   duracionGiro: 0.25
+  esferas: []
+--- !u!114 &672374864
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 672374858}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b89c870793c4e4289d7a016196192e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EsferasMareo
 --- !u!1 &675970335
 GameObject:
   m_ObjectHideFlags: 0
@@ -7334,7 +7510,7 @@ GameObject:
   - component: {fileID: 869131822}
   - component: {fileID: 869131821}
   m_Layer: 0
-  m_Name: funcion
+  m_Name: funcion1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7355,6 +7531,8 @@ MonoBehaviour:
   velocidadReducida: 2
   duracionLentitud: 1.5
   duracionGiro: 0.25
+  esferas:
+  - {fileID: 1037490364}
 --- !u!136 &869131822
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -8129,8 +8307,9 @@ GameObject:
   - component: {fileID: 973989699}
   - component: {fileID: 973989698}
   - component: {fileID: 973989702}
+  - component: {fileID: 973989703}
   m_Layer: 0
-  m_Name: mareo
+  m_Name: mareo2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8246,6 +8425,19 @@ MonoBehaviour:
   velocidadReducida: 2
   duracionLentitud: 1.5
   duracionGiro: 0.25
+  esferas: []
+--- !u!114 &973989703
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 973989697}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b89c870793c4e4289d7a016196192e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EsferasMareo
 --- !u!1 &977778215
 GameObject:
   m_ObjectHideFlags: 0
@@ -8976,8 +9168,9 @@ GameObject:
   - component: {fileID: 1037490360}
   - component: {fileID: 1037490359}
   - component: {fileID: 1037490363}
+  - component: {fileID: 1037490364}
   m_Layer: 0
-  m_Name: mareo
+  m_Name: mareo1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9093,6 +9286,19 @@ MonoBehaviour:
   velocidadReducida: 2
   duracionLentitud: 1.5
   duracionGiro: 0.25
+  esferas: []
+--- !u!114 &1037490364
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1037490358}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b89c870793c4e4289d7a016196192e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EsferasMareo
 --- !u!1 &1039340448
 GameObject:
   m_ObjectHideFlags: 0
@@ -9444,8 +9650,9 @@ GameObject:
   - component: {fileID: 1052704337}
   - component: {fileID: 1052704336}
   - component: {fileID: 1052704340}
+  - component: {fileID: 1052704341}
   m_Layer: 0
-  m_Name: mareo
+  m_Name: mareo6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9561,6 +9768,19 @@ MonoBehaviour:
   velocidadReducida: 2
   duracionLentitud: 1.5
   duracionGiro: 0.25
+  esferas: []
+--- !u!114 &1052704341
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1052704335}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b89c870793c4e4289d7a016196192e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EsferasMareo
 --- !u!1 &1071375409
 GameObject:
   m_ObjectHideFlags: 0
@@ -10125,6 +10345,79 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1131925193}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1167158052
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1167158055}
+  - component: {fileID: 1167158054}
+  - component: {fileID: 1167158053}
+  m_Layer: 0
+  m_Name: funcion4
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1167158053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1167158052}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af19d5607f5776547ad5a98b12d194fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MareoPlatform
+  velocidadReducida: 2
+  duracionLentitud: 1.5
+  duracionGiro: 0.25
+  esferas:
+  - {fileID: 1823564998}
+--- !u!136 &1167158054
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1167158052}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 1
+  m_Direction: 1
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &1167158055
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1167158052}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 14.26, y: -0.28996, z: 1.92}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1193681651
 GameObject:
   m_ObjectHideFlags: 0
@@ -10353,6 +10646,79 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1213396308}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1214248847
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1214248850}
+  - component: {fileID: 1214248849}
+  - component: {fileID: 1214248848}
+  m_Layer: 0
+  m_Name: funcion6
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1214248848
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1214248847}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af19d5607f5776547ad5a98b12d194fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MareoPlatform
+  velocidadReducida: 2
+  duracionLentitud: 1.5
+  duracionGiro: 0.25
+  esferas:
+  - {fileID: 1052704341}
+--- !u!136 &1214248849
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1214248847}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 1
+  m_Direction: 1
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &1214248850
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1214248847}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -6.06, y: -0.28996, z: 2.27}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1217802779
 GameObject:
   m_ObjectHideFlags: 0
@@ -12396,8 +12762,9 @@ GameObject:
   - component: {fileID: 1400057466}
   - component: {fileID: 1400057465}
   - component: {fileID: 1400057469}
+  - component: {fileID: 1400057470}
   m_Layer: 0
-  m_Name: mareo
+  m_Name: mareo8
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12513,6 +12880,19 @@ MonoBehaviour:
   velocidadReducida: 2
   duracionLentitud: 1.5
   duracionGiro: 0.25
+  esferas: []
+--- !u!114 &1400057470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400057464}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b89c870793c4e4289d7a016196192e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EsferasMareo
 --- !u!1 &1406494066
 GameObject:
   m_ObjectHideFlags: 0
@@ -16829,8 +17209,9 @@ GameObject:
   - component: {fileID: 1823564994}
   - component: {fileID: 1823564993}
   - component: {fileID: 1823564997}
+  - component: {fileID: 1823564998}
   m_Layer: 0
-  m_Name: mareo
+  m_Name: mareo4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16946,6 +17327,19 @@ MonoBehaviour:
   velocidadReducida: 2
   duracionLentitud: 1.5
   duracionGiro: 0.25
+  esferas: []
+--- !u!114 &1823564998
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1823564992}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b89c870793c4e4289d7a016196192e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EsferasMareo
 --- !u!1 &1857349832
 GameObject:
   m_ObjectHideFlags: 0
@@ -17071,8 +17465,9 @@ GameObject:
   - component: {fileID: 1863953431}
   - component: {fileID: 1863953430}
   - component: {fileID: 1863953434}
+  - component: {fileID: 1863953435}
   m_Layer: 0
-  m_Name: mareo
+  m_Name: mareo7
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17188,6 +17583,92 @@ MonoBehaviour:
   velocidadReducida: 2
   duracionLentitud: 1.5
   duracionGiro: 0.25
+  esferas: []
+--- !u!114 &1863953435
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1863953429}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b89c870793c4e4289d7a016196192e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EsferasMareo
+--- !u!1 &1887447439
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1887447442}
+  - component: {fileID: 1887447441}
+  - component: {fileID: 1887447440}
+  m_Layer: 0
+  m_Name: funcion5
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1887447440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1887447439}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af19d5607f5776547ad5a98b12d194fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MareoPlatform
+  velocidadReducida: 2
+  duracionLentitud: 1.5
+  duracionGiro: 0.25
+  esferas:
+  - {fileID: 672374864}
+--- !u!136 &1887447441
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1887447439}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 1
+  m_Direction: 1
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &1887447442
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1887447439}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 9.99, y: -0.28996, z: -2.12}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1889471096
 GameObject:
   m_ObjectHideFlags: 0
@@ -19238,7 +19719,7 @@ GameObject:
   - component: {fileID: 2045116100}
   - component: {fileID: 2045116099}
   m_Layer: 0
-  m_Name: funcion (1)
+  m_Name: funcion2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19259,6 +19740,8 @@ MonoBehaviour:
   velocidadReducida: 2
   duracionLentitud: 1.5
   duracionGiro: 0.25
+  esferas:
+  - {fileID: 973989703}
 --- !u!136 &2045116100
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -19291,7 +19774,7 @@ Transform:
   m_GameObject: {fileID: 2045116098}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6, y: -0.28996, z: 10.31}
+  m_LocalPosition: {x: -6.01, y: -0.28996, z: -10.08}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -20106,3 +20589,8 @@ SceneRoots:
   - {fileID: 869131823}
   - {fileID: 2045116101}
   - {fileID: 605039050}
+  - {fileID: 1167158055}
+  - {fileID: 1887447442}
+  - {fileID: 1214248850}
+  - {fileID: 574619392}
+  - {fileID: 351169625}
