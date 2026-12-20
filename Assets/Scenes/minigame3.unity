@@ -148,6 +148,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8aca2e987b174fc418430b2ed0ad1722, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::minigame3
+  worldStateManager: {fileID: 0}
   InputActions: {fileID: 0}
   colours:
   - {fileID: 2100000, guid: 35da116052cafde4abd5c46acb27c4c3, type: 2}
@@ -1336,7 +1337,7 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
-        m_CallState: 0
+        m_CallState: 2
 --- !u!114 &1104098655
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2343,7 +2344,7 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
-        m_CallState: 0
+        m_CallState: 2
 --- !u!114 &1463892071
 MonoBehaviour:
   m_ObjectHideFlags: 0
