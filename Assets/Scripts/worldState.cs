@@ -79,6 +79,15 @@ public class worldState : MonoBehaviour
         Debug.Log("World State: " + world);
     }
 
+    public void ResetWorld()
+    {
+        world = 10;
+
+        OnWorldStateChanged?.Invoke(world);
+
+        Debug.Log("World State reset: " + world);
+    }
+
     public string GetCountdown()
     {
         return countdown[world];

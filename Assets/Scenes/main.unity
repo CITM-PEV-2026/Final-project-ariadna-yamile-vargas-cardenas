@@ -21723,27 +21723,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0f12ac701e5c594408d1aec23aff5d52, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 31.7
+      value: 31.3
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0f12ac701e5c594408d1aec23aff5d52, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 164.2
+      value: 164.4
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0f12ac701e5c594408d1aec23aff5d52, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.70984626
+      value: 0.7098866
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0f12ac701e5c594408d1aec23aff5d52, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.007603248
+      value: -0.0011549859
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0f12ac701e5c594408d1aec23aff5d52, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.704274
+      value: 0.70431405
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0f12ac701e5c594408d1aec23aff5d52, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.007663407
+      value: -0.0011641274
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0f12ac701e5c594408d1aec23aff5d52, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -21755,7 +21755,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 0f12ac701e5c594408d1aec23aff5d52, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: -1.237
+      value: -0.188
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0f12ac701e5c594408d1aec23aff5d52, type: 3}
       propertyPath: m_Name
@@ -39371,6 +39371,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CamaraSeguir
   personaje: {fileID: 0}
   desplazamiento: {x: 0, y: 1.5, z: -9}
+  sensibilidad: 0.15
 --- !u!1 &1647072780
 GameObject:
   m_ObjectHideFlags: 0

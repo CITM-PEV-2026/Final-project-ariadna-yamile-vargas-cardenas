@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class GeneradorPersonaje : MonoBehaviour
@@ -43,9 +44,16 @@ public class GeneradorPersonaje : MonoBehaviour
                 puntoAparicion.rotation
             );
 
+            // Asignar personaje a la cámara
             camara.personaje = personajeCreado.transform;
+
+            // Asignar cámara al movimiento del personaje
+            MovimientoPersonaje movimiento = personajeCreado.GetComponent<MovimientoPersonaje>();
+
+            if (movimiento != null)
+            {
+                movimiento.camara = Camera.main.transform;
+            }
         }
     }
 }
-
-
