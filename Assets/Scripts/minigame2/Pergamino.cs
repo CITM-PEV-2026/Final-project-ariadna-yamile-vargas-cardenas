@@ -4,7 +4,7 @@ using UnityEngine.UI;
 
 public class Pergamino : MonoBehaviour
 {
-    bool hasWon;
+    int hasWon = 0; // 1 has won, 2 has lost
 
     public GameObject blackScreen;
     public GameObject whiteScreen;
@@ -42,6 +42,7 @@ public class Pergamino : MonoBehaviour
         confirmText.gameObject.SetActive(false);
         keepPlaying.gameObject.SetActive(false);
         leaveFR.gameObject.SetActive(false);
+        exit.gameObject.SetActive(true);
     }
 
     void OnTriggerEnter(Collider player)
@@ -74,23 +75,27 @@ public class Pergamino : MonoBehaviour
     
     public void GameOver()
     {
-        hasWon = false;
+        hasWon = 2;
     }
 
     public void Published()
     {
-        hasWon = true;
+        hasWon = 1;
     }
 
     void Update()
     {
-        if (hasWon == true)
+        if (hasWon == 1)
         {
             papyrus.gameObject.SetActive(false);
             textWon.gameObject.SetActive(true);
             backWon.gameObject.SetActive(true);
+            confirmText.gameObject.SetActive(false);
+            keepPlaying.gameObject.SetActive(false);
+            leaveFR.gameObject.SetActive(false);
+
         }
-        else if (hasWon == false)
+        else if (hasWon == 2)
         {
             papyrus.gameObject.SetActive(false);
             textLost.gameObject.SetActive(true);

@@ -1,3 +1,4 @@
+
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
@@ -58,7 +59,6 @@ public class ControladorHistoria : MonoBehaviour
 
     public void Avanzar()
     {
-        Debug.Log("BOTÓN SIGUIENTE PULSADO");
         if (diapositiva >= 4)
         {
             SceneManager.LoadScene("main");
@@ -77,35 +77,34 @@ public class ControladorHistoria : MonoBehaviour
 
     void MostrarDiapositiva()
     {
-        if (animacion != null)
-        {
-            StopCoroutine(animacion);
-            animacion = null;
-        }
-
         if (diapositiva == 4)
         {
             imagenHistoria.sprite = cerradas[4];
             botonSiguiente.SetActive(true);
-            return;
         }
-
-        botonSiguiente.SetActive(true);
-        animacion = StartCoroutine(AnimarBoca(diapositiva));
+        else
+        {
+            botonSiguiente.SetActive(true);
+            animacion = StartCoroutine(AnimarBoca());
+        }
     }
 
-    IEnumerator AnimarBoca(int numeroDiapositiva)
+    IEnumerator AnimarBoca()
     {
-        while (diapositiva == numeroDiapositiva)
+        bool abierta = false;
+
+        while (true)
         {
-            imagenHistoria.sprite = cerradas[numeroDiapositiva];
+            if (abierta)
+            {
+                imagenHistoria.sprite = abiertas[diapositiva];
+            }
+            else
+            {
+                imagenHistoria.sprite = cerradas[diapositiva];
+            }
 
-            yield return new WaitForSeconds(0.35f);
-
-            if (diapositiva != numeroDiapositiva)
-                yield break;
-
-            imagenHistoria.sprite = abiertas[numeroDiapositiva];
+            abierta = !abierta;
 
             yield return new WaitForSeconds(0.35f);
         }

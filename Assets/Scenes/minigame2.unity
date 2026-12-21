@@ -1691,7 +1691,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 121212983}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1079774913}
+        m_TargetAssemblyTypeName: Pergamino, Assembly-CSharp
+        m_MethodName: ReturnToGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &121260603
 GameObject:
   m_ObjectHideFlags: 0
@@ -3985,9 +3997,9 @@ RectTransform:
   - {fileID: 1294293579}
   m_Father: {fileID: 1208325352}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -343, y: -215}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 72, y: 19}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &312486968
@@ -4071,7 +4083,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 312486968}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1079774913}
+        m_TargetAssemblyTypeName: Pergamino, Assembly-CSharp
+        m_MethodName: ExitGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1001 &321242815
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14826,7 +14850,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1006114790}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1079774913}
+        m_TargetAssemblyTypeName: Pergamino, Assembly-CSharp
+        m_MethodName: GameOver
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &1006548329
 GameObject:
   m_ObjectHideFlags: 0
@@ -17741,18 +17777,18 @@ RectTransform:
   m_Children:
   - {fileID: 1525424370}
   - {fileID: 600713910}
-  - {fileID: 503690703}
-  - {fileID: 106667680}
   - {fileID: 488231165}
   - {fileID: 780254549}
   - {fileID: 1203798688}
-  - {fileID: 1513771776}
   - {fileID: 121212982}
-  - {fileID: 1329245165}
+  - {fileID: 2045777257}
+  - {fileID: 503690703}
+  - {fileID: 106667680}
+  - {fileID: 1513771776}
   - {fileID: 1006114789}
+  - {fileID: 1329245165}
   - {fileID: 312486967}
   - {fileID: 450322802}
-  - {fileID: 2045777257}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -20139,7 +20175,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1329245166}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1079774913}
+        m_TargetAssemblyTypeName: Pergamino, Assembly-CSharp
+        m_MethodName: Published
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1001 &1330735990
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23530,7 +23578,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1513771774}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1079774913}
+        m_TargetAssemblyTypeName: Pergamino, Assembly-CSharp
+        m_MethodName: GameOver
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1513771774
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -33130,6 +33190,6 @@ SceneRoots:
   - {fileID: 1210569474}
   - {fileID: 1427203835}
   - {fileID: 974918943}
+  - {fileID: 1402718591}
   - {fileID: 1079774912}
   - {fileID: 600035535}
-  - {fileID: 1402718591}
