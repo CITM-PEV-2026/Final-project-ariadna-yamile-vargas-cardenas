@@ -90,6 +90,10 @@ public class Pergamino : MonoBehaviour
             papyrus.gameObject.SetActive(false);
             textWon.gameObject.SetActive(true);
             backWon.gameObject.SetActive(true);
+            confirmText.gameObject.SetActive(false);
+            keepPlaying.gameObject.SetActive(false);
+            leaveFR.gameObject.SetActive(false);
+
         }
         else if (hasWon == 2)
         {
