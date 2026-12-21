@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using UnityEngine.UI;
 
 public class triggerL : MonoBehaviour
 {
@@ -17,15 +18,23 @@ public class triggerL : MonoBehaviour
     public GameObject textLost;
     public GameObject textWon;
 
+    //buttons
+    public Button backLost;
+    public Button backWon;
+
     void Start()
     {
         sideName = gameObject.name;
         score = 0;
         cubeCount = 0;
+
+        // hide all the elements that show when the minigame ends
         textLost.gameObject.SetActive(false);
         textWon.gameObject.SetActive(false);
         blackScreen.gameObject.SetActive(false);
         whiteScreen.gameObject.SetActive(false);
+        backLost.gameObject.SetActive(false);
+        backWon.gameObject.SetActive(false);
     }
 
     void OnTriggerEnter(Collider cube)
@@ -92,16 +101,18 @@ public class triggerL : MonoBehaviour
     {
         if (sideName == "toss" && cubeCount > maxCubes)
         {
-            if (score <= 8) // The player must have most correct to win
+            if (score <= 10) // The player must have most correct to win
             {
                 textLost.gameObject.SetActive(true);
                 blackScreen.gameObject.SetActive(true);
+                backLost.gameObject.SetActive(true);
                 textScore.color = Color.red;
             }
             else if (score > 8)
             {
                 textWon.gameObject.SetActive(true);
                 whiteScreen.gameObject.SetActive(true);
+                backWon.gameObject.SetActive(true);
                 textScore.color = Color.green;
             }
         }
