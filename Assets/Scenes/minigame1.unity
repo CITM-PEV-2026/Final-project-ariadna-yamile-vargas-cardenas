@@ -2248,7 +2248,7 @@ Transform:
   m_GameObject: {fileID: 505832208}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 7.92, y: 2.23, z: 1.77}
+  m_LocalPosition: {x: 7.92, y: 1.57, z: 1.77}
   m_LocalScale: {x: 8.034534, y: 0.4550469, z: 4.5072}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4286,7 +4286,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 2.193523, y: -0.9540144}
+  m_AnchoredPosition: {x: 2.193523, y: -0.867}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1157025293
@@ -5215,7 +5215,7 @@ Transform:
   m_GameObject: {fileID: 1288836024}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.62, y: 1.04, z: 0.78}
+  m_LocalPosition: {x: 4.62, y: 0.38, z: 0.78}
   m_LocalScale: {x: 3.5240116, y: 2.0859222, z: 0.17317533}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6314,7 +6314,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 2.198, y: -0.9540144}
+  m_AnchoredPosition: {x: 2.198, y: -0.867}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1632392014
@@ -7012,7 +7012,7 @@ Transform:
   m_GameObject: {fileID: 1867838257}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.92, y: 2.23, z: 1.77}
+  m_LocalPosition: {x: -7.92, y: 1.57, z: 1.77}
   m_LocalScale: {x: 8.034534, y: 0.4550469, z: 4.5072}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7858,7 +7858,7 @@ Transform:
   m_GameObject: {fileID: 2013496553}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.47, y: 1.04, z: 0.7800002}
+  m_LocalPosition: {x: -4.47, y: 0.38, z: 0.7800002}
   m_LocalScale: {x: 3.5240116, y: 2.0859222, z: 0.17317533}
   m_ConstrainProportionsScale: 0
   m_Children:
