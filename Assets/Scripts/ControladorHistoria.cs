@@ -1,3 +1,4 @@
+
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
@@ -43,25 +44,43 @@ public class ControladorHistoria : MonoBehaviour
                 break;
         }
 
+        if (reproductorVideo == null || fundido == null)
+        {
+            Debug.LogError("Falta conectar el reproductor o el fundido.");
+            return;
+        }
+
+        if (videoElegido == null)
+        {
+            Debug.LogError("No hay vídeo asignado al personaje elegido.");
+            return;
+        }
+
         Color color = fundido.color;
         color.a = 0;
         fundido.color = color;
 
-        if (videoElegido != null)
+        reproductorVideo.Stop();
+        reproductorVideo.playOnAwake = false;
+        reproductorVideo.isLooping = false;
+        reproductorVideo.source = VideoSource.VideoClip;
+        reproductorVideo.clip = videoElegido;
+
+        reproductorVideo.loopPointReached += AlTerminarVideo;
+
+        StartCoroutine(PrepararVideo());
+    }
+
+    IEnumerator PrepararVideo()
+    {
+        reproductorVideo.Prepare();
+
+        while (!reproductorVideo.isPrepared)
         {
-            reproductorVideo.isLooping = false;
-            reproductorVideo.playOnAwake = false;
-
-            reproductorVideo.clip = videoElegido;
-
-            reproductorVideo.loopPointReached += AlTerminarVideo;
-
-            reproductorVideo.Play();
+            yield return null;
         }
-        else
-        {
-            Debug.LogError("No se ha encontrado el vídeo del personaje.");
-        }
+
+        reproductorVideo.Play();
     }
 
     void AlTerminarVideo(VideoPlayer video)
@@ -89,5 +108,13 @@ public class ControladorHistoria : MonoBehaviour
         }
 
         SceneManager.LoadScene("main");
+    }
+
+    void OnDestroy()
+    {
+        if (reproductorVideo != null)
+        {
+            reproductorVideo.loopPointReached -= AlTerminarVideo;
+        }
     }
 }

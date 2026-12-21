@@ -438,7 +438,7 @@ VideoPlayer:
   m_TargetCameraAlpha: 1
   m_TargetCamera3DLayout: 0
   m_TargetCamera: {fileID: 0}
-  m_TargetTexture: {fileID: 0}
+  m_TargetTexture: {fileID: 8400000, guid: d01f8c58f26d54448ae583031a011e40, type: 2}
   m_TimeReference: 0
   m_TargetMaterialRenderer: {fileID: 0}
   m_TargetMaterialProperty: <noninit>
@@ -448,15 +448,13 @@ VideoPlayer:
   m_TimeUpdateMode: 2
   m_PlaybackSpeed: 1
   m_AudioOutputMode: 2
-  m_TargetAudioSources:
-  - {fileID: 0}
-  m_DirectAudioVolumes:
-  - 1
+  m_TargetAudioSources: []
+  m_DirectAudioVolumes: []
   m_Url: 
-  m_EnabledAudioTracks: 01
-  m_DirectAudioMutes: 00
-  m_ControlledAudioTrackCount: 1
-  m_PlayOnAwake: 0
+  m_EnabledAudioTracks: 
+  m_DirectAudioMutes: 
+  m_ControlledAudioTrackCount: 0
+  m_PlayOnAwake: 1
   m_SkipOnDrop: 1
   m_Looping: 0
   m_WaitForFirstFrame: 1
@@ -507,10 +505,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControladorHistoria
   reproductorVideo: {fileID: 876857323}
-  videoPersonaje1: {fileID: 32900000, guid: 1d987dce6a73ff44ab99869063fc6fc9, type: 3}
-  videoPersonaje2: {fileID: 32900000, guid: 1d987dce6a73ff44ab99869063fc6fc9, type: 3}
-  videoPersonaje3: {fileID: 32900000, guid: 1d987dce6a73ff44ab99869063fc6fc9, type: 3}
-  videoPersonaje4: {fileID: 32900000, guid: 1d987dce6a73ff44ab99869063fc6fc9, type: 3}
+  videoPersonaje1: {fileID: 32900000, guid: 6e1300db3a9d757499c4ba52434e651b, type: 3}
+  videoPersonaje2: {fileID: 32900000, guid: e2594c0e1d0b634478bf4afa4ca4df03, type: 3}
+  videoPersonaje3: {fileID: 32900000, guid: 7941b920851a0074db82ea5a3833fa37, type: 3}
+  videoPersonaje4: {fileID: 32900000, guid: b4327181c52a6174fa11d95f5f37150e, type: 3}
   fundido: {fileID: 373392526}
   duracionFundido: 1.5
 --- !u!1 &1299591811
