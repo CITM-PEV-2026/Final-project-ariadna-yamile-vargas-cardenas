@@ -53,24 +53,12 @@ public class ControladorHistoria : MonoBehaviour
                 break;
         }
 
-        for (int i = 0; i < 4; i++)
-        {
-            Debug.Log("Diapositiva " + i +
-                " CERRADA: " + cerradas[i].name +
-                " | ABIERTA: " + abiertas[i].name);
-        }
-
         MostrarDiapositiva();
     }
 
     public void Avanzar()
     {
-        if (animacion != null)
-        {
-            StopCoroutine(animacion);
-            animacion = null;
-        }
-
+        Debug.Log("BOTÓN SIGUIENTE PULSADO");
         if (diapositiva >= 4)
         {
             SceneManager.LoadScene("main");
@@ -78,43 +66,48 @@ public class ControladorHistoria : MonoBehaviour
         }
 
         diapositiva++;
+
+        if (animacion != null)
+        {
+            StopCoroutine(animacion);
+        }
+
         MostrarDiapositiva();
     }
 
     void MostrarDiapositiva()
     {
+        if (animacion != null)
+        {
+            StopCoroutine(animacion);
+            animacion = null;
+        }
+
         if (diapositiva == 4)
         {
             imagenHistoria.sprite = cerradas[4];
             botonSiguiente.SetActive(true);
+            return;
         }
-        else
-        {
-            botonSiguiente.SetActive(true);
-            animacion = StartCoroutine(AnimarBoca());
-        }
+
+        botonSiguiente.SetActive(true);
+        animacion = StartCoroutine(AnimarBoca(diapositiva));
     }
 
-    IEnumerator AnimarBoca()
+    IEnumerator AnimarBoca(int numeroDiapositiva)
     {
-        bool abierta = false;
-
-        while (true)
+        while (diapositiva == numeroDiapositiva)
         {
-            if (abierta)
-            {
-                imagenHistoria.sprite = abiertas[diapositiva];
-            }
-            else
-            {
-                imagenHistoria.sprite = cerradas[diapositiva];
-            }
+            imagenHistoria.sprite = cerradas[numeroDiapositiva];
 
-            abierta = !abierta;
+            yield return new WaitForSeconds(0.35f);
+
+            if (diapositiva != numeroDiapositiva)
+                yield break;
+
+            imagenHistoria.sprite = abiertas[numeroDiapositiva];
 
             yield return new WaitForSeconds(0.35f);
         }
     }
 }
-
-
