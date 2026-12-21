@@ -6578,7 +6578,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2cebc65dafe4d47a5beac6f0817f43b5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ReactivePlants
-  stateOfTheWorld: {fileID: 2017406107}
   plants:
   - {fileID: 155897887}
   - {fileID: 1401379330}
@@ -6587,9 +6586,17 @@ MonoBehaviour:
   - {fileID: 2100347236}
   - {fileID: 832603695}
   - {fileID: 320997221}
-  dystopianColor: {r: 0.40784314, g: 0.2509804, b: 0.14901961, a: 1}
-  utopianColor: {r: 0.5137255, g: 0.6392157, b: 0.34117648, a: 1}
-  transitionSpeed: 2
+  - {fileID: 465894444}
+  - {fileID: 442703486}
+  - {fileID: 1055888787}
+  - {fileID: 1929594931}
+  - {fileID: 775201861}
+  - {fileID: 1056127095}
+  - {fileID: 65655727}
+  - {fileID: 266852440}
+  dystopianColor: {r: 0.21698111, g: 0.10320249, b: 0.052198283, a: 1}
+  utopianColor: {r: 0.6725221, g: 0.8962264, b: 0.35933605, a: 1}
+  transitionSpeed: 5
 --- !u!4 &599511069
 Transform:
   m_ObjectHideFlags: 0

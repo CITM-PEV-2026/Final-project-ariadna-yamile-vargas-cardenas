@@ -148,7 +148,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8aca2e987b174fc418430b2ed0ad1722, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::minigame3
-  worldStateManager: {fileID: 0}
   InputActions: {fileID: 0}
   colours:
   - {fileID: 2100000, guid: 35da116052cafde4abd5c46acb27c4c3, type: 2}
@@ -2687,6 +2686,50 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1593892400}
   m_CullTransparentMesh: 1
+--- !u!1 &1662931272
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1662931274}
+  - component: {fileID: 1662931273}
+  m_Layer: 0
+  m_Name: World Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1662931273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1662931272}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41b1b224a85a72240b873e4d84674d9d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::worldState
+--- !u!4 &1662931274
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1662931272}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 39.55644, y: -0, z: 122.29122}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1678047731
 GameObject:
   m_ObjectHideFlags: 0
@@ -3059,3 +3102,4 @@ SceneRoots:
   - {fileID: 144573936}
   - {fileID: 1903750306}
   - {fileID: 14316417}
+  - {fileID: 1662931274}

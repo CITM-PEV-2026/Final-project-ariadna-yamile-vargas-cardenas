@@ -1,5 +1,4 @@
-using Unity.VisualScripting;
-using UnityEditor.SpeedTree.Importer;
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -7,7 +6,7 @@ using UnityEngine.UI;
 
 public class minigame3 : MonoBehaviour
 {
-    public worldState worldStateManager;
+    private worldState worldStateManager;
 
     public InputActionAsset InputActions;
     public Material[] colours;
@@ -49,35 +48,38 @@ public class minigame3 : MonoBehaviour
         clicking = InputSystem.actions.FindAction("Clicking");
         clicking.Enable();
         clicking.performed += ctx => CheckClick();
+
         timer = 35f;
         currentRound = 1;
         Round();
     }
 
-    //idea: fer com comprovar que s'ha clicat la q és de color diferent
-    //mirant si el color coincideix amb el del array
-    //sempre els pars (i el 0) son els colors bons (0, 2, 4, 6)
-    //i els impars son els dolents (1, 3, 5, 7)
+    private void Start()
+    {
+        worldStateManager = worldState.Instance;
+
+        if (worldStateManager == null)
+        {
+            Debug.LogError("World Manager not found!");
+        }
+    }
 
     private void Round()
     {
         for (int i = 0; i < balls.Length; i++)
         {
             balls[i].GetComponent<Renderer>().material.color = colours[colour].color;
-
         }
 
-        //we choose a random ball to have the bad colour
+        // We choose a random ball to have the bad colour
         OddOneOut = Random.Range(0, 8);
 
         balls[OddOneOut].GetComponent<Renderer>().material.color = colours[OddColour].color;
-        OddColour = OddColour + 2;
 
-        colour = colour + 2; ; //we skip two numbers so we don't choose an
-                               //odd colour as the main one
+        OddColour = OddColour + 2;
+        colour = colour + 2;
 
         playing = true;
-
     }
 
     private void Update()
@@ -98,13 +100,10 @@ public class minigame3 : MonoBehaviour
         TotalPoints.text = "Points: " + Points;
     }
 
-
     private void CheckClick()
     {
-
         if (clicking.WasPressedThisFrame())
         {
-
             Ray ray = Camera.main.ScreenPointToRay(Mouse.current.position.ReadValue());
             RaycastHit hit;
 
@@ -122,7 +121,6 @@ public class minigame3 : MonoBehaviour
                         currentRound++;
                         Invoke(nameof(Round), 0f);
                     }
-
                     else
                     {
                         EndOfGame(true);
@@ -135,46 +133,44 @@ public class minigame3 : MonoBehaviour
                     EndOfGame(false);
                 }
             }
-
         }
     }
 
     private void EndOfGame(bool WonLost)
     {
+        if (worldStateManager != null)
+        {
+            WorldStats();
+        }
+
+        level.gameObject.SetActive(false);
+        timeLeft.gameObject.SetActive(false);
+        TotalPoints.gameObject.SetActive(false);
+
         if (WonLost == true)
         {
-            if (worldStateManager != null)
-                WorldStats();
-            level.gameObject.SetActive(false);
-            timeLeft.gameObject.SetActive(false);
-            TotalPoints.gameObject.SetActive(false);
-            Destroy(TotalPoints);
-
             if (gameWon != null)
                 gameWon.gameObject.SetActive(true);
+
+            if (whiteScreen != null)
                 whiteScreen.gameObject.SetActive(true);
+
             if (backWon != null)
                 backWon.gameObject.SetActive(true);
-
         }
-
         else
         {
-            if (worldStateManager != null)
-                WorldStats();
-            level.gameObject.SetActive(false);
-            timeLeft.gameObject.SetActive(false);
-            TotalPoints.gameObject.SetActive(false);
-
             if (gameOver != null)
                 gameOver.gameObject.SetActive(true);
+
+            if (blackScreen != null)
                 blackScreen.gameObject.SetActive(true);
+
             if (backLost != null)
                 backLost.gameObject.SetActive(true);
-
         }
-
     }
+
     public void LoadScene()
     {
         SceneManager.LoadScene("main");
@@ -182,31 +178,23 @@ public class minigame3 : MonoBehaviour
 
     public void WorldStats()
     {
-
         if (Points <= 0)
         {
             worldStateManager.DecreaseWorld();
             worldStateManager.DecreaseWorld();
         }
-
         else if (Points > 0 && Points <= 6)
         {
-            //we are running a strict program LMAO, otherwise
-            //it would be too easy to win
             worldStateManager.DecreaseWorld();
         }
-
         else if (Points > 6 && Points <= 12)
         {
             worldStateManager.IncreaseWorld();
         }
-
         else
         {
             worldStateManager.IncreaseWorld();
             worldStateManager.IncreaseWorld();
         }
-
     }
-
 }

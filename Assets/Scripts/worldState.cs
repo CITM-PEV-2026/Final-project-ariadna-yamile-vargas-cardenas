@@ -4,6 +4,8 @@ using System;
 
 public class worldState : MonoBehaviour
 {
+    public static worldState Instance;
+
     private int world = 10;
 
     private string[] countdown =
@@ -36,6 +38,18 @@ public class worldState : MonoBehaviour
     public int World
     {
         get { return world; }
+    }
+
+    void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        Instance = this;
+        DontDestroyOnLoad(gameObject);
     }
 
     void Start()
