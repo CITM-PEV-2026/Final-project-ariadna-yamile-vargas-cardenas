@@ -326,6 +326,7 @@ GameObject:
   - component: {fileID: 743077303}
   - component: {fileID: 743077302}
   - component: {fileID: 743077301}
+  - component: {fileID: 743077304}
   m_Layer: 5
   m_Name: BotonSiguiente
   m_TagString: Untagged
@@ -447,6 +448,64 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 743077299}
   m_CullTransparentMesh: 1
+--- !u!114 &743077304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 743077299}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2817ff83d804849bfbdba974970f373a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ControladorHistoria
+  imagenHistoria: {fileID: 0}
+  botonSiguiente: {fileID: 0}
+  personaje1Cerradas:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  personaje1Abiertas:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  personaje2Cerradas:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  personaje2Abiertas:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  personaje3Cerradas:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  personaje3Abiertas:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  personaje4Cerradas:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  personaje4Abiertas:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
 --- !u!1 &966390386
 GameObject:
   m_ObjectHideFlags: 0
@@ -675,6 +734,7 @@ GameObject:
   - component: {fileID: 1698420493}
   - component: {fileID: 1698420495}
   - component: {fileID: 1698420494}
+  - component: {fileID: 1698420496}
   m_Layer: 5
   m_Name: ImagenHistoria
   m_TagString: Untagged
@@ -739,6 +799,64 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1698420492}
   m_CullTransparentMesh: 1
+--- !u!114 &1698420496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1698420492}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2817ff83d804849bfbdba974970f373a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ControladorHistoria
+  imagenHistoria: {fileID: 0}
+  botonSiguiente: {fileID: 743077299}
+  personaje1Cerradas:
+  - {fileID: 21300000, guid: 8a1897dd4e26449b4a02c851380c2b86, type: 3}
+  - {fileID: 21300000, guid: ddf4721bb00e04048b6fb2f335d3c0aa, type: 3}
+  - {fileID: 21300000, guid: 62a1135ce475647f1a3839fbe4b87173, type: 3}
+  - {fileID: 21300000, guid: edfe4bfc2c7374176b2c51795b409a91, type: 3}
+  - {fileID: 21300000, guid: 72cdac764f63f40febaef8c79cbc8007, type: 3}
+  personaje1Abiertas:
+  - {fileID: 21300000, guid: ebcb4f9d578964b0da85dd42a54a7b39, type: 3}
+  - {fileID: 21300000, guid: 7f1c0a6f02caf47399d4b706931cea56, type: 3}
+  - {fileID: 21300000, guid: 1d9af6a2c87a747ffb1438122be847ee, type: 3}
+  - {fileID: 21300000, guid: 2bfb5167ba7624428b5c81fa149697a6, type: 3}
+  personaje2Cerradas:
+  - {fileID: 21300000, guid: b34441f7908f6431eb987b66aecb6765, type: 3}
+  - {fileID: 21300000, guid: 30af59cca45f8334f814f7318c2d9dd2, type: 3}
+  - {fileID: 21300000, guid: 626911f44061b4d9bbe240adac66a020, type: 3}
+  - {fileID: 21300000, guid: 8e8fa0b0d19a04ee8bb8d4a27cdac02c, type: 3}
+  - {fileID: 21300000, guid: 3be0812fbfe0643f6863268b590640ae, type: 3}
+  personaje2Abiertas:
+  - {fileID: 21300000, guid: b68476161df2843448111906c030464a, type: 3}
+  - {fileID: 21300000, guid: da1e29dbe3232e744b938f826705e2d9, type: 3}
+  - {fileID: 21300000, guid: a0f9028199c924363ad08929fa015cd4, type: 3}
+  - {fileID: 21300000, guid: ac932eec6c52d4580a06f80f389dcbd0, type: 3}
+  personaje3Cerradas:
+  - {fileID: 21300000, guid: 65bcf3fc6e7cc4b9eac222cb7986e80f, type: 3}
+  - {fileID: 21300000, guid: 6a0f5bdccf08a3e498e41a15e2c9c779, type: 3}
+  - {fileID: 21300000, guid: 74c7a9729c2874f2eaad448a005874a1, type: 3}
+  - {fileID: 21300000, guid: dd3e0f6fdfb6649f4927abf959ea5358, type: 3}
+  - {fileID: 21300000, guid: 6bae95ce2383c4330b04daa0b60ca7d4, type: 3}
+  personaje3Abiertas:
+  - {fileID: 21300000, guid: e0a1ffa4356c84c05b0c36378353c59d, type: 3}
+  - {fileID: 21300000, guid: 462475a809e18ac44ab4bd4d180249af, type: 3}
+  - {fileID: 21300000, guid: bbda569318af24d56883dd3eb9e32731, type: 3}
+  - {fileID: 21300000, guid: 9e095ceae894f42709f9cbfcfd6d11af, type: 3}
+  personaje4Cerradas:
+  - {fileID: 21300000, guid: 6a5d75c8d1ef74d8eaa233c47d5d281a, type: 3}
+  - {fileID: 21300000, guid: 281fbeb700c93ce45be40160d3deb815, type: 3}
+  - {fileID: 21300000, guid: 5e23628067641472b9f81314edad310a, type: 3}
+  - {fileID: 21300000, guid: 0ca5f5cf610c04086928f1323e090693, type: 3}
+  - {fileID: 21300000, guid: 709e4770ce9df47b98fb1429c8673b66, type: 3}
+  personaje4Abiertas:
+  - {fileID: 21300000, guid: 82c0b172238694052bc9d3df06c46dca, type: 3}
+  - {fileID: 21300000, guid: 5ee30eeadc0c045d9a99412013359b42, type: 3}
+  - {fileID: 21300000, guid: 6fe90cd525c224f39956faf8bbe90175, type: 3}
+  - {fileID: 21300000, guid: d10099e4f71584e76a6d8aefa8fcc429, type: 3}
 --- !u!1 &1736824745
 GameObject:
   m_ObjectHideFlags: 0
