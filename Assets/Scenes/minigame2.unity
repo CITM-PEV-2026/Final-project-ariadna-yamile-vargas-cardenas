@@ -1691,7 +1691,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 121212983}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1079774913}
+        m_TargetAssemblyTypeName: Pergamino, Assembly-CSharp
+        m_MethodName: ReturnToGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &121260603
 GameObject:
   m_ObjectHideFlags: 0
@@ -4071,7 +4083,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 312486968}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1079774913}
+        m_TargetAssemblyTypeName: Pergamino, Assembly-CSharp
+        m_MethodName: ExitGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1001 &321242815
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14826,7 +14850,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1006114790}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1079774913}
+        m_TargetAssemblyTypeName: Pergamino, Assembly-CSharp
+        m_MethodName: GameOver
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &1006548329
 GameObject:
   m_ObjectHideFlags: 0
@@ -20139,7 +20175,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1329245166}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1079774913}
+        m_TargetAssemblyTypeName: Pergamino, Assembly-CSharp
+        m_MethodName: Published
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1001 &1330735990
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23530,7 +23578,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1513771774}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1079774913}
+        m_TargetAssemblyTypeName: Pergamino, Assembly-CSharp
+        m_MethodName: GameOver
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1513771774
 MonoBehaviour:
   m_ObjectHideFlags: 0
