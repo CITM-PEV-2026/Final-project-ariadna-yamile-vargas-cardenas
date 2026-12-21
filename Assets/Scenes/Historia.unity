@@ -507,10 +507,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControladorHistoria
   reproductorVideo: {fileID: 876857323}
-  videoPersonaje1: {fileID: 32900000, guid: 6e1300db3a9d757499c4ba52434e651b, type: 3}
-  videoPersonaje2: {fileID: 32900000, guid: 1218c4156c229a445a3ae6885b513f2c, type: 3}
-  videoPersonaje3: {fileID: 32900000, guid: 1218c4156c229a445a3ae6885b513f2c, type: 3}
-  videoPersonaje4: {fileID: 32900000, guid: 1218c4156c229a445a3ae6885b513f2c, type: 3}
+  videoPersonaje1: {fileID: 32900000, guid: 1d987dce6a73ff44ab99869063fc6fc9, type: 3}
+  videoPersonaje2: {fileID: 32900000, guid: 1d987dce6a73ff44ab99869063fc6fc9, type: 3}
+  videoPersonaje3: {fileID: 32900000, guid: 1d987dce6a73ff44ab99869063fc6fc9, type: 3}
+  videoPersonaje4: {fileID: 32900000, guid: 1d987dce6a73ff44ab99869063fc6fc9, type: 3}
   fundido: {fileID: 373392526}
   duracionFundido: 1.5
 --- !u!1 &1299591811
