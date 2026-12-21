@@ -811,7 +811,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2817ff83d804849bfbdba974970f373a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControladorHistoria
-  imagenHistoria: {fileID: 0}
+  imagenHistoria: {fileID: 1698420494}
   botonSiguiente: {fileID: 743077299}
   personaje1Cerradas:
   - {fileID: 21300000, guid: 8a1897dd4e26449b4a02c851380c2b86, type: 3}

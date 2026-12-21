@@ -53,11 +53,24 @@ public class ControladorHistoria : MonoBehaviour
                 break;
         }
 
+        for (int i = 0; i < 4; i++)
+        {
+            Debug.Log("Diapositiva " + i +
+                " CERRADA: " + cerradas[i].name +
+                " | ABIERTA: " + abiertas[i].name);
+        }
+
         MostrarDiapositiva();
     }
 
     public void Avanzar()
     {
+        if (animacion != null)
+        {
+            StopCoroutine(animacion);
+            animacion = null;
+        }
+
         if (diapositiva >= 4)
         {
             SceneManager.LoadScene("main");
@@ -65,12 +78,6 @@ public class ControladorHistoria : MonoBehaviour
         }
 
         diapositiva++;
-
-        if (animacion != null)
-        {
-            StopCoroutine(animacion);
-        }
-
         MostrarDiapositiva();
     }
 
