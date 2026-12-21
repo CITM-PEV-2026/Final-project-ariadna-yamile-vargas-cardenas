@@ -55,7 +55,7 @@ public class Pergamino : MonoBehaviour
 
     // Button actions
 
-    public ExitGame()
+    public void ExitGame()
     {
         blackScreen.gameObject.SetActive(true);
         confirmText.gameObject.SetActive(true);
@@ -63,7 +63,7 @@ public class Pergamino : MonoBehaviour
         leaveFR.gameObject.SetActive(true);
         exit.gameObject.SetActive(false);
     }
-    public ReturnToGame()
+    public void ReturnToGame()
     {
         blackScreen.gameObject.SetActive(false);
         confirmText.gameObject.SetActive(false);
@@ -72,12 +72,12 @@ public class Pergamino : MonoBehaviour
         exit.gameObject.SetActive(true);
     }
     
-    public GameOver()
+    public void GameOver()
     {
         hasWon = false;
     }
 
-    public Published()
+    public void Published()
     {
         hasWon = true;
     }
