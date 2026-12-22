@@ -2196,19 +2196,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c88b32442e2a89840b9804ffc8926676, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pergamino
-  blackScreen: {fileID: 0}
-  whiteScreen: {fileID: 0}
-  textLost: {fileID: 0}
-  textWon: {fileID: 0}
-  papyrus: {fileID: 0}
-  confirmText: {fileID: 0}
-  backLost: {fileID: 0}
-  backWon: {fileID: 0}
-  publish: {fileID: 0}
-  toss: {fileID: 0}
-  exit: {fileID: 0}
-  keepPlaying: {fileID: 0}
-  leaveFR: {fileID: 0}
 --- !u!1 &171969648
 GameObject:
   m_ObjectHideFlags: 0
@@ -4011,7 +3998,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 72, y: 19}
+  m_AnchoredPosition: {x: 147, y: 71}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &312486968
@@ -16395,19 +16382,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c88b32442e2a89840b9804ffc8926676, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pergamino
-  blackScreen: {fileID: 0}
-  whiteScreen: {fileID: 0}
-  textLost: {fileID: 0}
-  textWon: {fileID: 0}
-  papyrus: {fileID: 0}
-  confirmText: {fileID: 0}
-  backLost: {fileID: 0}
-  backWon: {fileID: 0}
-  publish: {fileID: 0}
-  toss: {fileID: 0}
-  exit: {fileID: 0}
-  keepPlaying: {fileID: 0}
-  leaveFR: {fileID: 0}
 --- !u!1 &1097554737
 GameObject:
   m_ObjectHideFlags: 0
@@ -17858,19 +17832,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c88b32442e2a89840b9804ffc8926676, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pergamino
-  blackScreen: {fileID: 0}
-  whiteScreen: {fileID: 0}
-  textLost: {fileID: 0}
-  textWon: {fileID: 0}
-  papyrus: {fileID: 0}
-  confirmText: {fileID: 0}
-  backLost: {fileID: 0}
-  backWon: {fileID: 0}
-  publish: {fileID: 0}
-  toss: {fileID: 0}
-  exit: {fileID: 0}
-  keepPlaying: {fileID: 0}
-  leaveFR: {fileID: 0}
 --- !u!1001 &1208639764
 PrefabInstance:
   m_ObjectHideFlags: 0

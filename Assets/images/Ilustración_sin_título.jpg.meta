@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 048b22eda5d2e0349a0175f66eaf40ed
+guid: 87cab100f99b06349a300b300f9bf15d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6369879539158651996
-    second: "Ilustracio\u0301n_sin_ti\u0301tulo_0"
+      213: -2237416436589368271
+    second: "Ilustraci\xF3n_sin_t\xEDtulo_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,7 +115,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Ilustracio\u0301n_sin_ti\u0301tulo_0"
+      name: "Ilustraci\xF3n_sin_t\xEDtulo_0"
       rect:
         serializedVersion: 2
         x: 0
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4ab6b66ee44a997a0800000000000000
-      internalID: -6369879539158651996
+      spriteID: 13c6872fa9913f0e0800000000000000
+      internalID: -2237416436589368271
       vertices: []
       indices: 
       edges: []
